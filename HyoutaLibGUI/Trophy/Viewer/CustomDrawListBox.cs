@@ -33,7 +33,7 @@ namespace HyoutaLibGUI.Trophy.Viewer {
 				}
 
 				TrophyConfNode tc = (TrophyConfNode)item;
-				e.Graphics.DrawImage( tc.GameThumbnail, 0, e.Bounds.Y, 160, 88 );
+				e.Graphics.DrawImage(GuiUtils.SystemBitmapFromHyoutaBitmap(tc.GameThumbnail), 0, e.Bounds.Y, 160, 88);
 
 				string text = tc.TitleName;
 				SizeF stringSize = e.Graphics.MeasureString( text, this.Font );
@@ -52,7 +52,7 @@ namespace HyoutaLibGUI.Trophy.Viewer {
 					}
 				}
 
-				e.Graphics.DrawImage( t.TrophyThumbnail, 0, e.Bounds.Y, 60, 60 );
+				e.Graphics.DrawImage(GuiUtils.SystemBitmapFromHyoutaBitmap(t.TrophyThumbnail), 0, e.Bounds.Y, 60, 60);
 
 				string text = item.ToString();
 				SizeF stringSize = e.Graphics.MeasureString( text, this.Font );
